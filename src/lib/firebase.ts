@@ -2,14 +2,14 @@ import { initializeApp } from "firebase/app";
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyACq_OJJ1RAEtPFNBSBPNuDHKGmpBENrBE",
-  authDomain: "bmapp-e67d8.firebaseapp.com",
-  databaseURL: "https://bmapp-e67d8-test.asia-southeast1.firebasedatabase.app/",
-  projectId: "bmapp-e67d8",
-  storageBucket: "bmapp-e67d8.firebasestorage.app",
-  messagingSenderId: "505147122687",
-  appId: "1:505147122687:web:6f45cbd97e3761059c3dca",
-  measurementId: "G-DSGP22BGDE",
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  databaseURL: process.env.NEXT_PUBLIC_FIREBASE_DATABASE_URL,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
+  measurementId: process.env.NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID,
 };
 
 // Firebase 초기화
