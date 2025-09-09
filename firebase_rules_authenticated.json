@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "pc_commands": {
+      "$pc_id": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "authorized_keys": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    }
+  }
+}
